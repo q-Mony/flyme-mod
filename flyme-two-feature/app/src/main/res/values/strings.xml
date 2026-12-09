@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flyme 双功能模块</string>
+    <string name="xposed_description">Flyme 多小窗和最近任务堆叠样式</string>
+</resources>
